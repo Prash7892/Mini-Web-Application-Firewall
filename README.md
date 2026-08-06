@@ -1,13 +1,24 @@
-Ghost Shield — Enterprise Web Application Firewall
+# 🛡️ Ghost Shield
 
-The project combines a FastAPI backend with a web-based dashboard for monitoring WAF activity.
+# **Enterprise Web Application Firewall (WAF)**
 
-Project Status: College/Academic Project — Local deployment currently supported. Cloud deployment can be added in a future version.
+### 🔒 Intelligent Threat Detection • 🚦 Rate Limiting • 📊 Real-Time Security Dashboard
 
-🔗 Live Demo & Repository
-Live: https://web-application-firewall.prashantsingh.workers.dev/
+A modern **Enterprise Web Application Firewall (WAF)** built with **FastAPI** and a responsive **web-based dashboard** to detect, monitor, and mitigate common web application attacks in real time.
 
-✨ Features
+**Project Status:** 🎓 **College / Academic Project**
+**Deployment:** ✅ Local Deployment Supported *(Cloud deployment can be added in a future version.)*
+
+---
+
+## 🌐 Live Demo
+
+🔗 **https://web-application-firewall.prashantsingh.workers.dev/**
+
+---
+
+## ✨ Features
+
 🔐 Threat Detection
 
 Ghost Shield currently detects several common attack patterns:
