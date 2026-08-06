@@ -4,6 +4,9 @@ The project combines a FastAPI backend with a web-based dashboard for monitoring
 
 Project Status: College/Academic Project — Local deployment currently supported. Cloud deployment can be added in a future version.
 
+🔗 Live Demo & Repository
+Live: https://web-application-firewall.prashantsingh.workers.dev/
+
 ✨ Features
 🔐 Threat Detection
 
