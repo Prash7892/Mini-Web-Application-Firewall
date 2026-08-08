@@ -133,26 +133,23 @@ Attack categories
 Rate limiting information
 Backend uptime
 
-Add a screenshot of your dashboard to the screenshots/ folder and display it here:
-
-![Ghost Shield Dashboard](screenshots/dashboard.png)
 ## 🔍 Detection Categories
 
 Ghost Shield uses pattern-based detection rules for:
 
-SQL Injection
+SQL Injection :-
 
 Detects patterns associated with SQL injection attempts.
 
-XSS
+XSS :-
 
 Detects common script injection patterns and JavaScript-based payloads.
 
-Path Traversal
+Path Traversal :-
 
 Detects traversal sequences attempting to access files outside the intended directory.
 
-Command Injection
+Command Injection :-
 
 Detects common shell command injection patterns.
 
