@@ -32,14 +32,15 @@ JNDI / Log4Shell injection
 
 The backend includes IP-based rate limiting to restrict excessive requests within a defined time window.
 
-🚫 IP Blocking
+## 🚫 IP Blocking
 
 Administrators can manually:
 
 Block an IP address
 Unblock an IP address
 View currently blocked IP addresses
-📊 Security Dashboard
+
+## 📊 Security Dashboard
 
 The frontend provides a dashboard for monitoring:
 
@@ -52,7 +53,8 @@ Command Injection attempts
 Rate-limited requests
 Backend uptime
 Recent request logs
-📝 Request Logging
+
+## 📝 Request Logging
 
 The WAF records information such as:
 
@@ -67,7 +69,8 @@ User-Agent
 
 The backend also provides log pagination and filtering/search functionality.
 
-echnologies Used
+## Technologies Used:
+
 Frontend
 HTML5
 CSS3
@@ -81,11 +84,14 @@ Uvicorn
 Regular Expressions
 JSON-based logging
 CORS
-⚙️ Requirements
+
+## ⚙️ Requirements
 Python 3.9 or newer
 pip
 Modern web browser
-🚀 Installation
+
+## 🚀 Installation
+
 1. Clone the repository
 git clone https://github.com/YOUR-USERNAME/Ghost-Shield-WAF.git
 cd Ghost-Shield-WAF
@@ -109,11 +115,12 @@ in a modern web browser.
 The dashboard will attempt to connect to the backend at:
 
 http://127.0.0.1:8080
-🧪 Attack Testing
+
+## 🧪 Attack Testing
 
 A dedicated test endpoint allows security testing using custom payloads to determine whether the WAF would classify a request as malicious.
 
-📊 Dashboard
+## 📊 Dashboard
 
 The dashboard provides a visual overview of WAF activity and periodically retrieves data from the FastAPI backend.
 
@@ -129,7 +136,7 @@ Backend uptime
 Add a screenshot of your dashboard to the screenshots/ folder and display it here:
 
 ![Ghost Shield Dashboard](screenshots/dashboard.png)
-🔍 Detection Categories
+## 🔍 Detection Categories
 
 Ghost Shield uses pattern-based detection rules for:
 
@@ -149,7 +156,7 @@ Command Injection
 
 Detects common shell command injection patterns.
 
-🎓 Project Purpose
+## 🎓 Project Purpose
 
 Ghost Shield was developed as an academic cybersecurity project to demonstrate concepts related to:
 
@@ -162,7 +169,7 @@ Security logging
 API development
 Cybersecurity monitoring
 
-👨‍💻 Developer
+## 👨‍💻 Developer
 
 Prashant Kumar Singh
-(Cybersecurity Student)
+Cybersecurity Student | Web Security Enthusiast | Ethical Hacking Learner
