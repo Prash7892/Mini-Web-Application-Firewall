@@ -25,6 +25,7 @@ import argparse
 from pathlib import Path
 from collections import deque, defaultdict
 from datetime import datetime, timezone
+from urllib.parse import unquote_plus
 
 import uvicorn
 from fastapi import FastAPI, Request, Response, Query
@@ -242,7 +243,8 @@ async def waf_middleware(request: Request, call_next):
 
     # --- 3. Attack pattern detection ---
     # Build inspection string from URL path + query string
-    inspect_target = request.url.path + "?" + str(request.query_params)
+    inspect_target = (unquote_plus(unquote_plus(request.url.path)) + "?"
+                      + unquote_plus(unquote_plus(request.url.query)))
 
     # Also inspect request body for mutating methods
     body_bytes = b""
